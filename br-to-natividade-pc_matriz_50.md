@@ -47,6 +47,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-pc_matriz_50/BR-TO-NATIVIDADE-PC_MATRZ_50-ARQTRAD-LVE-TER-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - citekey: "@iphan:01422.000040/2022-77"
+        note: "Anexo IX"
   - id: BR-TO-NATIVIDADE-PC_MATRZ_50-ARQTRAD-LVE-COB-DA-200
     title: "Planta de Cobertura"
     relation_type: architecturalSurvey
@@ -60,6 +63,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-pc_matriz_50/BR-TO-NATIVIDADE-PC_MATRZ_50-ARQTRAD-LVE-COB-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - citekey: "@iphan:01422.000040/2022-77"
+        note: "Anexo IX"
   - id: BR-TO-NATIVIDADE-PC_MATRZ_50-ARQTRAD-LVE-F01-DA-200
     title: "Elevação"
     relation_type: architecturalSurvey
@@ -73,6 +79,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-pc_matriz_50/BR-TO-NATIVIDADE-PC_MATRZ_50-ARQTRAD-LVE-F01-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - citekey: "@iphan:01422.000040/2022-77"
+        note: "Anexo IX"
   - id: BR-TO-NATIVIDADE-PC_MATRZ_50-ARQTRAD-LVE-C01-DA-200
     title: "Corte"
     relation_type: architecturalSurvey
@@ -86,6 +95,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-pc_matriz_50/BR-TO-NATIVIDADE-PC_MATRZ_50-ARQTRAD-LVE-C01-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - citekey: "@iphan:01422.000040/2022-77"
+        note: "Anexo IX"
   - id: BR-TO-NATIVIDADE-PC_MATRZ_50-ARQTRAD-LVE-C02-DA-200
     title: "Corte"
     relation_type: architecturalSurvey
@@ -99,6 +111,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-pc_matriz_50/BR-TO-NATIVIDADE-PC_MATRZ_50-ARQTRAD-LVE-C02-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - citekey: "@iphan:01422.000040/2022-77"
+        note: "Anexo IX"
 
 work_rights:
   - rights_type: "specific"

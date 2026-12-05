@@ -36,7 +36,7 @@ id: 58WJ77RF+9W4
 resources:
   - id: BR-TO-NATIVIDADE-R_7_SETEMBRO_86-ARQTRAD-LVE-TER-DA-200
     title: "Planta Baixa do Térreo"
-    relation_type: architecturalSurvey
+    relation_type: floorPlanOf
     perspective: "1"
     unit:
       refid_type: "uri"
@@ -47,6 +47,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-r_7_setembro_86/BR-TO-NATIVIDADE-R_7_SETEMBRO_86-ARQTRAD-LVE-TER-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - refid: '@iphan:01422.000545/2022-31'
+        note: "ANEXO VII"
   - id: BR-TO-NATIVIDADE-R_7_SETEMBRO_86-ARQTRAD-LVE-COB-DA-200
     title: "Planta de Cobertura"
     relation_type: architecturalSurvey
@@ -60,6 +63,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-r_7_setembro_86/BR-TO-NATIVIDADE-R_7_SETEMBRO_86-ARQTRAD-LVE-COB-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - refid: '@iphan:01422.000545/2022-31'
+        note: "ANEXO VII"
   - id: BR-TO-NATIVIDADE-R_7_SETEMBRO_86-ARQTRAD-LVE-F01-DA-200
     title: "Elevação"
     relation_type: architecturalSurvey
@@ -73,6 +79,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-r_7_setembro_86/BR-TO-NATIVIDADE-R_7_SETEMBRO_86-ARQTRAD-LVE-F01-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - refid: '@iphan:01422.000545/2022-31'
+        note: "ANEXO VII"
   - id: BR-TO-NATIVIDADE-R_7_SETEMBRO_86-ARQTRAD-LVE-C01-DA-200
     title: "Corte"
     relation_type: architecturalSurvey
@@ -86,6 +95,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-r_7_setembro_86/BR-TO-NATIVIDADE-R_7_SETEMBRO_86-ARQTRAD-LVE-C01-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - refid: '@iphan:01422.000545/2022-31'
+        note: "ANEXO VII"
   - id: BR-TO-NATIVIDADE-R_7_SETEMBRO_86-ARQTRAD-LVE-C02-DA-200
     title: "Corte"
     relation_type: architecturalSurvey
@@ -99,6 +111,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-r_7_setembro_86/BR-TO-NATIVIDADE-R_7_SETEMBRO_86-ARQTRAD-LVE-C02-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - refid: '@iphan:01422.000545/2022-31'
+        note: "ANEXO VII"
 
 work_rights:
   - rights_type: "specific"

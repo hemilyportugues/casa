@@ -46,6 +46,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-r_rafael_xavier/BR-TO-NATIVIDADE-R_RAFAEL_XAVIER-ARQTRAD-LVE-TER-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - refid: '@iphan:01422.000545/2022-31'
+        note: "ANEXO IX"
   - id: BR-TO-NATIVIDADE-R_RAFAEL_XAVIER-ARQTRAD-LVE-F01-DA-200
     title: "Elevação"
     relation_type: architecturalSurvey
@@ -59,6 +62,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-r_rafael_xavier/BR-TO-NATIVIDADE-R_RAFAEL_XAVIER-ARQTRAD-LVE-F01-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - refid: '@iphan:01422.000545/2022-31'
+        note: "ANEXO IX"
   - id: BR-TO-NATIVIDADE-R_RAFAEL_XAVIER-ARQTRAD-LVE-F02-DA-200
     title: "Elevação"
     relation_type: architecturalSurvey
@@ -72,6 +78,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-r_rafael_xavier/BR-TO-NATIVIDADE-R_RAFAEL_XAVIER-ARQTRAD-LVE-F02-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - refid: '@iphan:01422.000545/2022-31'
+        note: "ANEXO IX"
   - id: BR-TO-NATIVIDADE-R_RAFAEL_XAVIER-ARQTRAD-LVE-C01-DA-200
     title: "Corte"
     relation_type: architecturalSurvey
@@ -85,6 +94,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-r_rafael_xavier/BR-TO-NATIVIDADE-R_RAFAEL_XAVIER-ARQTRAD-LVE-C01-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - refid: '@iphan:01422.000545/2022-31'
+        note: "ANEXO IX"
   - id: BR-TO-NATIVIDADE-R_RAFAEL_XAVIER-ARQTRAD-LVE-C02-DA-20
     title: "Corte"
     relation_type: architecturalSurvey
@@ -98,6 +110,9 @@ resources:
         content_url: "https://desenho.tradicional.arq.br/br-to-natividade-r_rafael_xavier/BR-TO-NATIVIDADE-R_RAFAEL_XAVIER-ARQTRAD-LVE-C02-DA-200"
     author: "orcid:0009-0006-7479-6365"
     record_date: 2025-03-05
+    bibliographic_citation:
+      - refid: '@iphan:01422.000545/2022-31'
+        note: "ANEXO IX"
 
 work_rights:
   - rights_type: "specific"

@@ -68,10 +68,10 @@ site:
         [-36.6038787581847,-6.487862678855789],
         [-36.6038005698465,-6.48776522907464]
       ]]
-    srs_name: "EPSG:4326"
     source:
       legal_body_type: "corporate"
       title: "Global Building Atlas LoD1"
+      legal_body_type: "corporate"
       id: "doi:10.14459/2025MP1782307"
 
 location_historic:  # A FAZER: Completar com referência a um vocabulário controlado.
@@ -176,11 +176,7 @@ resources:
       - refid: '@feijo:2002arquitetura'
         note: "p. 88"
   - id: "BR-RN-ACARI-FAZ_MALHADA_VERMELHA-ARQTRAD-LVO-SOB-DA-100"
-<<<<<<< HEAD
     title: Planta do sótão
-=======
-    title: Planta do pavimento térreo
->>>>>>> upstream/main
     relation_type: architecturalSurvey
     perspective: 1
     unit:
@@ -196,11 +192,7 @@ resources:
       - refid: '@feijo:2002arquitetura'
         note: "p. 88"
   - id: "BR-RN-ACARI-FAZ_MALHADA_VERMELHA-ARQTRAD-LVO-F01-DA-100"
-<<<<<<< HEAD
     title: Fachada frontal
-=======
-    title: Planta do pavimento térreo
->>>>>>> upstream/main
     relation_type: architecturalSurvey
     perspective: 2
     unit:
@@ -216,11 +208,7 @@ resources:
       - refid: '@feijo:2002arquitetura'
         note: "p. 88"
   - id: "BR-RN-ACARI-FAZ_MALHADA_VERMELHA-ARQTRAD-LVO-C01-DA-100"
-<<<<<<< HEAD
-    title: "Corte 01"
-=======
-    title: Planta do pavimento térreo
->>>>>>> upstream/main
+    title: Corte 01
     relation_type: architecturalSurvey
     perspective: 3
     unit:
